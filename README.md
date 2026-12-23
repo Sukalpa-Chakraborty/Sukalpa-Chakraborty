@@ -8,7 +8,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58E6F2&center=true&vCenter=true&width=750&height=50&lines=CSE+Student+%7C+Software+Developer;Web+Development+Enthusiast;Building+Projects+That+Matter;Learning+Through+Code;Always+Learning+%26+Growing" alt="Animated Typing Text" />
 </a>
 
-<h3>CSE Student | Software Developer | Web Development Enthusiast</h3>
+<h3> Software Developer |Full Stack Developer </h3>
 
 <i>Learning through code. Building through curiosity. Growing through projects.</i>
 
